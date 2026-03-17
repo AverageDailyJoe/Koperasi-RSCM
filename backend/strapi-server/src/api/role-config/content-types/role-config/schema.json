@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "role_configs",
+  "info": {
+    "singularName": "role-config",
+    "pluralName": "role-configs",
+    "displayName": "RoleConfig"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "roleName": {
+      "type": "string"
+    },
+    "dashboardComponents": {
+      "type": "string"
+    },
+    "navLink": {
+      "type": "json"
+    }
+  }
+}
