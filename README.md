@@ -22,7 +22,7 @@ Before firing up the application, please understand the authentication and acces
     /gate: Verification and secure proxy layer.
 
     /dashboard: The restricted administration control panel.
-
+```
 💻 Manual Execution Specifications
 
 If you choose to run each service manually, you must open three separate terminal windows and execute the following configuration parameters:
@@ -33,24 +33,24 @@ If you choose to run each service manually, you must open three separate termina
     Port: Localhost 5173
 
     Command:
-
-    npm run dev
-    ```
+```bash
+npm run dev
+```
 
 ### 2. Backend API Layer (Node.js + Express)
 *   **Directory:** `/backend`
 *   **Port:** Localhost `4000`
 *   **Command:**
 ```bash
-    npm start
-    ```
+npm start
+```
 
 ### 3. Network Proxy Layer (NGROK Tunneling)
 *   **Prerequisite:** Ensure your `ngrok.yml` configuration file maps tunnels for both port `5173` and `4000`.
 *   **Command:**
 ```bash
-    ngrok start --all
-    ```
+ngrok start --all
+```
 
 ---
 
